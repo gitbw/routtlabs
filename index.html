@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>routtlabs — Systems, AI &amp; Automation</title>
+  <meta name="description" content="Independent technical consulting and R&amp;D focused on Unix/Linux systems, local AI workflows, and home automation.">
+  <style>
+    :root {
+      --bg: #f6f6f4;
+      --fg: #18181b;
+      --muted: #52525b;
+      --border: #d4d4d8;
+      --accent: #0f766e;
+      --card: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0c0e;
+        --fg: #e4e4e7;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #2dd4bf;
+        --card: #121215;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 14px;
+      line-height: 1.6;
+      padding: 3rem 1.25rem;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .prompt {
+      color: var(--accent);
+      font-weight: 700;
+      margin-right: 0.5rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .intro {
+      margin-bottom: 2.5rem;
+      max-width: 68ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    @media (max-width: 640px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 1.25rem;
+    }
+
+    .card h2 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card ul {
+      list-style: none;
+      font-size: 0.85rem;
+    }
+
+    .card li::before {
+      content: "> ";
+      color: var(--accent);
+    }
+
+    .card li {
+      margin-bottom: 0.25rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.875rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    a:hover,
+    a:focus {
+      border-bottom-color: var(--accent);
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span class="prompt">#</span>routtlabs</h1>
+      <p class="subtitle">Systems architecture, local AI workflows, and home automation.</p>
+    </header>
+
+    <section class="intro">
+      <div class="section-label">Overview</div>
+      <p>
+        Independent technical consulting and R&amp;D focused on resilient, self-hosted
+        infrastructure. Practical engineering across legacy Unix, modern Linux,
+        and privacy-first AI pipelines—built to run reliably on hardware you control.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-label">Capabilities</div>
+      <div class="grid">
+        <div class="card">
+          <h2>01. Unix &amp; Linux</h2>
+          <p>Architecture, administration, and troubleshooting for production systems.</p>
+          <ul>
+            <li>Legacy Solaris &amp; modern Linux</li>
+            <li>Uptime, redundancy &amp; fault recovery</li>
+            <li>Observability &amp; telemetry</li>
+            <li>Shell scripting &amp; CLI tooling</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>02. Applied AI</h2>
+          <p>Practical, local-first AI integration without unnecessary cloud lock-in.</p>
+          <ul>
+            <li>Self-hosted LLM deployment</li>
+            <li>Model routing &amp; MCP workflows</li>
+            <li>Personal knowledge bases</li>
+            <li>Automated task pipelines</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>03. Home Automation</h2>
+          <p>Local-first control systems, sensing, and long-term data retention.</p>
+          <ul>
+            <li>Home Assistant architecture</li>
+            <li>NVR &amp; RTSP camera integration</li>
+            <li>Time-series sensor logging</li>
+            <li>Containerized homelab stacks</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>04. Miscellaneous Advisory</h2>
+          <p>Secondary disciplines and empirical side inquiries, by request.</p>
+          <ul>
+            <li>Applied thermal dynamics</li>
+            <li>Mechanical &amp; carbureted troubleshooting</li>
+            <li>Deductive blind tasting</li>
+            <li>Geopolitical consultation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <span class="meta">Contact: </span>
+        <span id="contact-email"></span>
+        <noscript><span class="meta">info [at] routtlabs [dot] com</span></noscript>
+      </div>
+      <div class="meta">Available for consulting &amp; architecture reviews.</div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var u = "info";
+      var d = ["routtlabs", "com"].join(".");
+      var addr = u + String.fromCharCode(64) + d;
+      var a = document.createElement("a");
+      a.href = "mailto:" + addr;
+      a.textContent = addr;
+      document.getElementById("contact-email").appendChild(a);
+    })();
+  </script>
+</body>
+</html>
